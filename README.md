@@ -1,18 +1,9 @@
 # Student Registration System (Java Swing)
 
-## Requirements
-- JDK 8 or later
-- VS Code with Java Extension Pack, IntelliJ IDEA, Eclipse, or NetBeans
-
-## Run in VS Code terminal
-From the project folder, run:
-
-```bash
-javac -encoding UTF-8 -d out src/StudentRegistration.java
-java -cp out StudentRegistration
-```
+A simple Java Swing application for entering and validating student registration details.
 
 ## Features
+
 - Student name, roll number, department, email, and phone fields
 - Male/Female gender selection
 - Required-field validation
@@ -21,7 +12,20 @@ java -cp out StudentRegistration
 - Registration confirmation dialog
 - Clear form button
 
-## Project files
-- `src/StudentRegistration.java` - application source code
-- `README.md` - setup and run instructions
-- `Student_Registration_Output.pdf` - application screenshot for submission
+## Requirements
+
+- JDK 8 or later
+- A Java IDE or terminal
+
+## Run the application
+
+From the project folder:
+
+```bash
+javac StudentRegistration.java
+java StudentRegistration
+```
+
+## Project file
+
+- `StudentRegistration.java` - application source code
